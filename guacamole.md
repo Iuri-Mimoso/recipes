@@ -1,7 +1,7 @@
 # Guacamole
 ##Ingredients
 *avocado
-*lime 
+*lime
 *salt
 ##instructions
 
